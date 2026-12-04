@@ -119,23 +119,17 @@
                         ASP.NET Core MVC · .NET 10 · EF Core · SQL Server · ASP.NET Identity · MonsterASP.NET
                     </p>
                     <p class="card-text small">
-                        A full-stack personal finance application for managing and visualizing income,
-                        expenses, and investments. Features secure authentication, financial reporting,
-                        and a structured, maintainable architecture.
+                        A full-stack personal finance application for managing and visualizing income, expenses, and investments. Features secure authentication, financial reporting, and asynchronous financial data imports.
                     </p>
                     <ul class="mb-2 small">
                         <li>Layered architecture with separation of concerns between presentation, business logic, and data access</li>
                         <li>Relational database modeling and code-first database migrations using EF Core</li>
                         <li>Authentication and authorization using ASP.NET Core Identity</li>
+                        <li>Background processing with Hangfire for importing expenses, incomes, and investments.</li>
+                        <li>Local file storage for uploaded import files.</li>
                         <li>Automated testing with dedicated Core and Web test projects</li>
-                        <li>Production deployment with environment-specific configuration and secure secrets management</li>
+                        <li>Infrastructure migration from Microsoft Azure to MonsterASP.NET, replacing Azure Blob Storage and Queue Storage.</li>
                     </ul>
-                    <div class="border-start border-primary border-3 ps-2 py-1 mt-3">
-                        <small class="text-muted">
-                            <i class="bi bi-info-circle me-1"></i>
-                            Hosting migration from Microsoft Azure to MonsterASP.NET in progress.
-                        </small>
-                    </div>
                     <div class="mt-auto d-flex gap-2 flex-wrap">
                         <a href="https://github.com/Tomonobu22/BudgetTracker.git" class="button" target="_blank">
                             <i class="bi bi-github"></i> GitHub <i class="fab fa-github" style="font-size: 16px;"></i>
@@ -143,16 +137,16 @@
                         <a href="https://mybudgettracker.runasp.net/" class="button" target="_blank">
                             <i class="bi bi-box-arrow-up-right"></i> Live Demo
                         </a>
-                        <!--<a id="openLoginBtn" class="button ms-auto">API Call</a>-->
+                        <a id="openLoginBtn" class="button ms-auto">API Call</a>
                     </div>
 
-                    <!--<div id="loginBox" class="box hidden mt-3">
-        <h3>Authenticate</h3>
-        <input type="text" id="username" value="admin@budget.com" placeholder="Username" />
-        <input type="password" id="password" value="Budget123!" placeholder="Password" />
-        <button id="loginBtn" class="btn btn-primary">Login & Call API (Report)</button>
-        <pre id="result"></pre>
-    </div>-->
+                    <div id="loginBox" class="box hidden mt-3">
+                        <h3>Authenticate</h3>
+                        <input type="text" id="username" value="admin@budget.com" placeholder="Username" />
+                        <input type="password" id="password" value="Budget123!" placeholder="Password" />
+                        <button id="loginBtn" class="btn btn-primary">Login & Call API (Report)</button>
+                        <pre id="result"></pre>
+                    </div>
                 </div>
             </div>
 
