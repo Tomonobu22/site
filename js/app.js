@@ -27,7 +27,16 @@ openLoginBtn.addEventListener("click", () => {
 });
 
 loginBtn.addEventListener("click", async (e) => {
-    const username = document.getElementById("username").value;
+    let username = document.getElementById("username").value;
+    // We usually match the username and email address for Budget Tracker app.
+    // However, for the demo account, we will use a username that is more user-friendly.
+    // If the user enters the demo username, we will replace it with the actual email address for authentication.
+
+    if (username === 'user1@budget.com') {
+        // Update the email for the demo account
+        username = 'tofu.dzn@gmail.com';
+    }
+
     const password = document.getElementById("password").value;
     result.textContent = "Authenticating...";
 
